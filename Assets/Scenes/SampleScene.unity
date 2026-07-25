@@ -373,7 +373,7 @@ GameObject:
   - component: {fileID: 953486831}
   - component: {fileID: 953486830}
   m_Layer: 0
-  m_Name: Square (4)
+  m_Name: Platforms
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -651,7 +651,7 @@ GameObject:
   - component: {fileID: 1617895534}
   - component: {fileID: 1617895533}
   m_Layer: 0
-  m_Name: Square (2)
+  m_Name: Platforms
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -790,7 +790,7 @@ GameObject:
   - component: {fileID: 1689613937}
   - component: {fileID: 1689613936}
   m_Layer: 0
-  m_Name: Square (3)
+  m_Name: Platforms
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -930,7 +930,8 @@ GameObject:
   - component: {fileID: 1764912820}
   - component: {fileID: 1764912825}
   - component: {fileID: 1764912826}
-  m_Layer: 0
+  - component: {fileID: 1764912827}
+  m_Layer: 2
   m_Name: Character
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1043,7 +1044,7 @@ Transform:
   m_GameObject: {fileID: 1764912818}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -19.59, y: -8.39, z: 0}
+  m_LocalPosition: {x: -19.59, y: -8.67, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1062,6 +1063,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerControlsTrue
   playerSpeed: 6
+  jumpForce: 12
   movement: {fileID: 7323154427485417335, guid: 6a0bd74dc576fd7418c227893c66659e, type: 3}
   jump: {fileID: 8895771721603429660, guid: 6a0bd74dc576fd7418c227893c66659e, type: 3}
   grab: {fileID: -8924939359320064991, guid: 6a0bd74dc576fd7418c227893c66659e, type: 3}
@@ -1096,6 +1098,33 @@ MonoBehaviour:
   m_DefaultActionMap: Movement
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
+--- !u!50 &1764912827
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1764912818}
+  m_BodyType: 0
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 3
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 4
 --- !u!1 &2010942830
 GameObject:
   m_ObjectHideFlags: 0
